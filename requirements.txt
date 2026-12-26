@@ -1,6 +1,8 @@
 # ── AI Meeting Assistant ── requirements.txt ──────────────────────────────────
 # Python >= 3.10 recommended
 
+audioop-lts; python_version >= "3.13"
+
 # ── Audio / Video acquisition ─────────────────────────────────────────────────
 yt-dlp>=2024.4.9                  # Download audio from YouTube URLs
 pydub>=0.25.1                     # Audio file manipulation / format conversion
@@ -45,4 +47,4 @@ fpdf2>=2.7.9                      # Lightweight alternative PDF library
 python-dotenv>=1.0.0              # Load API keys from .env
 numpy>=1.26.0
 tqdm>=4.66.0                      # Progress bars
-requests>=2.32.0
+requests>=2.32.
